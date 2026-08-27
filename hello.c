@@ -1,4 +1,3 @@
-
 /**
  * Author: Koen Allgood
  *         EMAIL
@@ -14,5 +13,7 @@ int main(int argc, char **argv) {
 
   printf("Hello World!\n");
   printf("I love the School of Computing!\n");
+  printf("Koen Allgood!\n");
+  printf("Computer Science Major\n");
   return 0;
 }
