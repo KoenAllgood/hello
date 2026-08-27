@@ -15,5 +15,7 @@ int main(int argc, char **argv) {
   printf("I love the School of Computing!\n");
   printf("Koen Allgood!\n");
   printf("Computer Science Major\n");
+  printf("Bradly Hayes!\n");
+  printf("Computer Engineering\n");
   return 0;
 }
